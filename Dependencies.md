@@ -1,5 +1,5 @@
 GLFW  
-GLEW/GLAD  
+GLEW/GLUT 
 assimp  
 GLM  
 stb_image  
