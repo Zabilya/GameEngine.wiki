@@ -19,7 +19,7 @@
 1. Edit toolchain settings - add MinGW and set its folder to C:\MSYS2\mingw64
 	1.1. If something isn't set automatically search for it in C:\MSYS2\mingw64\bin
 2. Editing CMakeLists.txt in new project. Example:
-'
+`
 	cmake_minimum_required(VERSION 3.15)
 	project(msys2_test)
 
@@ -35,8 +35,7 @@
 	add_executable(msys2_test main.cpp)
 	target_link_libraries(msys2_test
         	glfw3 glew32 opengl32 assimp)
-'
-
+`
 ## Test code ##
 `
 #include <GL/glew.h>
