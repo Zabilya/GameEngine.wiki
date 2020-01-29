@@ -36,7 +36,8 @@
         	glfw3 glew32 opengl32 assimp)
 
 ## Test code ##
-`#include <GL/glew.h>
+``
+#include <GL/glew.h>
 #include <GLFW/glfw3.h>
 #include <iostream>
 #include <thread>
@@ -81,4 +82,5 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(3));
     printf("EVERYTHING WORKS!\n");
     return 0;
-}`
+}
+``
