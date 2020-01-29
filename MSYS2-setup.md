@@ -35,7 +35,6 @@
 	target_link_libraries(msys2_test
         	glfw3 glew32 opengl32 assimp)
 
-====================================
 ## Test code ##
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
@@ -84,5 +83,3 @@ int main() {
     printf("EVERYTHING WORKS!\n");
     return 0;
 }
-
-===========================================================================================
