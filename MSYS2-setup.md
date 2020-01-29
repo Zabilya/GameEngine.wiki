@@ -1,9 +1,9 @@
 ## Installing MSYS2 and MinGW64 ##
 1. Download and run MSYS2 x86_64 installation (preferably: leave default installation folder) - https://www.msys2.org/
-2. Run mingw64.exe in C:\msys64 (MinGW terminal) and execute following commands to update everything and install MinGW64 C/C++ toolchain and build tools:
-	2.1. pacman -Syu
-	2.2. pacman -Su
-	2.3. pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-gdb mingw-w64-x86_64-make
+2. Run mingw64.exe in C:\msys64 (MinGW terminal) and execute following commands to update everything and install MinGW64 C/C++ toolchain and build tools:	
+2.1. pacman -Syu
+2.2. pacman -Su
+2.3. pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-gdb mingw-w64-x86_64-make
 
 ## Installing project dependencies packages with pacman (GLM and STB_IMAGE ARE HEADER ONLY) ##
 1. pacman -S mingw-w64-x86_64-glfw
@@ -36,7 +36,7 @@
         	glfw3 glew32 opengl32 assimp)
 
 ## Test code ##
-#include <GL/glew.h>
+`#include <GL/glew.h>
 #include <GLFW/glfw3.h>
 #include <iostream>
 #include <thread>
@@ -50,7 +50,6 @@ void lib_test() {
     Assimp::Importer importer;
     importer.FreeScene();
 }
-
 
 int main() {
     lib_test();
@@ -82,4 +81,4 @@ int main() {
     std::this_thread::sleep_for(std::chrono::seconds(3));
     printf("EVERYTHING WORKS!\n");
     return 0;
-}
+}`
