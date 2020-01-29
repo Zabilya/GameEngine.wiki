@@ -8,7 +8,7 @@ pacman -Su
 pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-gdb mingw-w64-x86_64-make
 ```
 
-## Installing project dependencies packages with pacman (GLM and STB_IMAGE ARE HEADER ONLY) ##
+## Installing project dependencies packages with pacman ##
 ```
 pacman -S mingw-w64-x86_64-glfw
 pacman -S mingw-w64-x86_64-glew
@@ -16,6 +16,7 @@ pacman -S mingw-w64-x86_64-glm
 pacman -S mingw-w64-x86_64-assimp
 ```
 Gitclone https://github.com/nothings/stb.git into include directory in your project
+P.S. GLM and STB_IMAGE are **_header only_**
 ## Creating new project and setting up CLion ##
 1. Edit toolchain settings - add MinGW and set its folder to C:\MSYS2\mingw64
 1. If something isn't set automatically search for it in C:\MSYS2\mingw64\bin
