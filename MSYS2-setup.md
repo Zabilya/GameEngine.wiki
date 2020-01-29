@@ -1,9 +1,9 @@
 ## Installing MSYS2 and MinGW64 ##
 1. Download and run MSYS2 x86_64 installation (preferably: leave default installation folder) - https://www.msys2.org/
-2. Run mingw64.exe in C:\msys64 (MinGW terminal) and execute following commands to update everything and install MinGW64 C/C++ toolchain and build tools:	
-2.1. pacman -Syu
-2.2. pacman -Su
-2.3. pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-gdb mingw-w64-x86_64-make
+1. Run mingw64.exe in C:\msys64 (MinGW terminal) and execute following commands to update everything and install MinGW64 C/C++ toolchain and build tools:
+* pacman -Syu
+* pacman -Su
+* pacman -S mingw-w64-x86_64-gcc mingw-w64-x86_64-cmake mingw-w64-x86_64-gdb mingw-w64-x86_64-make
 
 ## Installing project dependencies packages with pacman (GLM and STB_IMAGE ARE HEADER ONLY) ##
 1. pacman -S mingw-w64-x86_64-glfw
@@ -19,6 +19,7 @@
 1. Edit toolchain settings - add MinGW and set its folder to C:\MSYS2\mingw64
 	1.1. If something isn't set automatically search for it in C:\MSYS2\mingw64\bin
 2. Editing CMakeLists.txt in new project. Example:
+'
 	cmake_minimum_required(VERSION 3.15)
 	project(msys2_test)
 
@@ -34,9 +35,10 @@
 	add_executable(msys2_test main.cpp)
 	target_link_libraries(msys2_test
         	glfw3 glew32 opengl32 assimp)
+'
 
 ## Test code ##
-``
+`
 #include <GL/glew.h>
 #include <GLFW/glfw3.h>
 #include <iostream>
@@ -83,4 +85,4 @@ int main() {
     printf("EVERYTHING WORKS!\n");
     return 0;
 }
-``
+`
